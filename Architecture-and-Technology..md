@@ -4,10 +4,10 @@ This project will be written in vanilla JavaScript with a strong focus on visual
 
 Canvas
 
-    Rendering visualizations and animations.
+    - Rendering visualizations and animations.
 
 Plotly
 
-    Rendering graphs and charts using vanilla JavaScript.
+    - Rendering graphs and charts using vanilla JavaScript.
 
 
