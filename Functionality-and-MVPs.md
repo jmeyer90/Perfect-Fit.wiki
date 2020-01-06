@@ -6,7 +6,8 @@
 
 3- Create animated transitions between visualizations.
 
-Bonus-
+
+### Bonus-
 
 1- Add more complex visualizations:
 
