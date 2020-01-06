@@ -1,4 +1,24 @@
-The following Readme was based off the following with slight alterations.
+All scripts for this project are located in src/scripts. 
+
+Install all packages with npm install and run the code using npm start.
+
+The file structure is as follows:
+
+    * src/
+
+        index.js
+
+        scripts/
+
+        styles/
+
+            index.scss
+
+The External APIs used are:
+* Canvas: JavaScript visualization library
+* Plotly: Javascript graphing library
+
+### The following setup Readme was based off the following with slight alterations.
 [Mrcjbradley JS Project Skeleton](https://github.com/mrcjbradley/js_project_skeleton)
 
 ### 1. git init
