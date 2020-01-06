@@ -5,3 +5,5 @@
 [Architecture & Technology](https://github.com/jmeyer90/perfect_fit/wiki/Architecture-and-Technology.)
 
 [Functionality & MVPS](https://github.com/jmeyer90/perfect_fit/wiki/Functionality-and-MVPs)
+
+[ Implementation Timeline](https://github.com/jmeyer90/perfect_fit/wiki/Implementation-Timeline)
