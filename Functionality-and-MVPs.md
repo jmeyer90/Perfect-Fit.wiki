@@ -9,7 +9,7 @@
 
 ### Bonus-
 
-1- Add more complex visualizations:
+Add more complex visualizations:
 
 * Fractals
 * Mobius Bands
