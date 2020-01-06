@@ -1,5 +1,8 @@
-All scripts for this project are located in src/scripts. 
+The background of the page is an interactive visualization of a specific mathematical concept in a minimalist design focused on a clean user experience.
 
+Click on the top left button to bring a drop-down to see the possible mathematical concepts to choose from. A new drop-down will render in the same place with a conceptual description of the concept, the formulas associated with the concept, and links to where this math can be found in art and nature. There will be a button here to return to the prior drop-down where you can select one of the other mathematical concepts.
+
+All scripts for this project are located in src/scripts. 
 Install all packages with npm install and run the code using npm start.
 
 The file structure is as follows:
@@ -39,3 +42,8 @@ The External APIs used are:
         styles/
 
             index.scss
+### 5. Create the following files:
+* webpack.common.js
+* webpack.dev.js
+* webpack.prod.js
+* postcss.config.js
