@@ -7,3 +7,5 @@
 [Functionality & MVPS](https://github.com/jmeyer90/perfect_fit/wiki/Functionality-and-MVPs)
 
 [ Implementation Timeline](https://github.com/jmeyer90/perfect_fit/wiki/Implementation-Timeline)
+
+[Wireframes](https://github.com/jmeyer90/perfect_fit/wiki/_new)
